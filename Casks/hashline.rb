@@ -1,5 +1,5 @@
 cask "hashline" do
-  version "1.0.2"
+  version "1.1.0"
   sha256 :no_check
 
   url "https://hashline.hesse.works/download/Hashline.dmg"
